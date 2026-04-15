@@ -1,11 +1,11 @@
 {
-  "name": "mcp-server-fanqie",
+  "name": "@iflow-mcp/fysh1010-mcp-server-fanqie",
   "version": "0.1.0",
   "description": "A FanQie (Tomato) Novel MCP Server",
   "private": false,
   "type": "module",
   "bin": {
-    "mcp-server-fanqie": "./build/index.js"
+    "iflow-mcp_fysh1010-mcp-server-fanqie": "./build/index.js"
   },
   "files": [
     "build"
